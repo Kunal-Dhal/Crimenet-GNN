@@ -1,0 +1,8 @@
+torchdata==0.7.0 
+dgl==2.1.0
+torch==2.1.0
+steamlit
+pandas
+folium
+geopy
+streamlit_folium
